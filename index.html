@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طلبك جاهز: شي إن</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Tahoma, Arial, sans-serif;
+            background: linear-gradient(135deg, #f8e9ef, #f4f4f4);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 450px;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        }
+
+        .brand {
+            text-align: center;
+            font-size: 27px;
+            font-weight: bold;
+            color: #222;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 23px;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            text-align: center;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .notice {
+            background: #fff4e5;
+            border: 1px solid #f0d3a8;
+            color: #704b16;
+            padding: 12px;
+            border-radius: 9px;
+            font-size: 13px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin: 14px 0 7px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 15px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #d66b91;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 22px;
+            padding: 14px;
+            background: #222;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #444;
+        }
+
+        #message {
+            display: none;
+            margin-top: 18px;
+            padding: 13px;
+            background: #e9f7ed;
+            color: #246b38;
+            border-radius: 8px;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            color: #888;
+            font-size: 12px;
+            margin-top: 22px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="brand">طلبك جاهز من شي إن</div>
+
+        <h1>تفاصيل الطلب</h1>
+
+        <p class="description">
+            يرجى إدخال بيانات الطلب.
+        </p>
+
+        <div class="notice">
+            
+        </div>
+
+        <form id="orderForm">
+
+            <label>الاسم الرباعي</label>
+            <input type="text" placeholder="أدخل الاسم الرباعي">
+
+            <label>الدولة</label>
+            <input type="text" placeholder="الدولة">
+
+            <label>المحافظة</label>
+            <input type="text" placeholder="المحافظة">
+
+            <label>المنطقة</label>
+            <input type="text" placeholder="المنطقة">
+
+            <button type="submit">عرض تفاصيل الطلب</button>
+
+        </form>
+
+        <div id="message">
+            تمت المحاكاة بنجاح.
+            لم يتم إرسال أو حفظ أي بيانات.
+        </div>
+
+        <footer>
+            محاكاة تعليمية مستقلة
+        </footer>
+
+    </div>
+
+    <script>
+        document.getElementById("orderForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("message").style.display = "block";
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
